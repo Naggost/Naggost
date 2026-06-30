@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://vetainmobiliaria.com">🌐 Proyecto en vivo</a> &nbsp;·&nbsp;
+  <a href="https://naggost-portfolio.vercel.app">🌐 Portfolio</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/nicolás-agostini-562335247/">💼 LinkedIn</a> &nbsp;·&nbsp;
   <a href="mailto:nicoagostini38@gmail.com">✉️ Contacto</a>
 </p>
@@ -50,7 +50,19 @@ Me enfoco en construir aplicaciones web reales, completas y mantenibles — de l
 
 ---
 
-### 🏡 Proyecto destacado
+### 🚀 Proyectos destacados
+
+#### Portfolio personal — mi carta de presentación
+Sitio donde reúno mis proyectos y muestro cómo trabajo, **en producción**.
+
+- 🎨 Diseño premium y minimal, con fondo 3D (un sol renderizado con shaders) y micro-interacciones.
+- ⚡ Performance adaptativa según el dispositivo y código tipado de punta a punta.
+- 🛡️ Headers de seguridad (CSP / HSTS) y formulario con protección anti-spam.
+- ⚙️ **Stack:** Next.js, React, TypeScript, Tailwind CSS, Three.js.
+
+🔗 **[Ver en vivo → naggost-portfolio.vercel.app](https://naggost-portfolio.vercel.app)** &nbsp;·&nbsp; [Código](https://github.com/Naggost/portfolio)
+
+<br>
 
 #### Veta Inmobiliaria — Plataforma web + panel de gestión
 Sitio web profesional para una inmobiliaria de Córdoba, **en producción**.
