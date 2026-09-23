@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://naggost-portfolio.vercel.app">🌐 Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://nico-portfolio-lovat.vercel.app">🌐 Portfolio</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/nicolás-agostini-562335247/">💼 LinkedIn</a> &nbsp;·&nbsp;
   <a href="mailto:nicoagostini38@gmail.com">✉️ Contacto</a>
 </p>
@@ -60,7 +60,7 @@ Sitio donde reúno mis proyectos y muestro cómo trabajo, **en producción**.
 - 🛡️ Headers de seguridad (CSP / HSTS) y formulario con protección anti-spam.
 - ⚙️ **Stack:** Next.js, React, TypeScript, Tailwind CSS, Three.js.
 
-🔗 **[Ver en vivo → naggost-portfolio.vercel.app](https://naggost-portfolio.vercel.app)** &nbsp;·&nbsp; [Código](https://github.com/Naggost/portfolio)
+🔗 **[Ver en vivo → nico-portfolio-lovat.vercel.app](https://nico-portfolio-lovat.vercel.app)** &nbsp;·&nbsp; [Código](https://github.com/Naggost/portfolio)
 
 <br>
 
